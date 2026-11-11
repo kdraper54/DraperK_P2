@@ -1,8 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Chewy&family=League+Spartan:wght@100..900&display=swap");
+body {
+  margin: 0;
+  padding: 0;
+}
+
 h1 {
-  font-family: "Chewy";
+  font-family: "Chewy", sans-serif;
   font-size: 6.25rem;
   text-transform: uppercase;
+  color: #203C54;
 }
 
 h2 {
@@ -23,26 +29,55 @@ p {
 }
 
 #button {
-  background-color: #FFA435;
-  color: #203C54;
-  border-radius: 1.125rem;
-  width: 10rem;
+  background-color: #ffffff;
+  padding: 1rem;
+  border: 0.25rem solid #FFA435;
+  border-radius: 2rem;
   display: flex;
   justify-content: center;
   align-content: center;
 }
+#button:hover {
+  background-color: #FFA435;
+  color: #ffffff;
+}
 #button a {
-  font-family: "League Spartan";
+  font-family: "League Spartan", sans-serif;
   font-size: 1.125rem;
   text-transform: uppercase;
-  font-weight: bold;
+  font-weight: 700;
+  color: #203C54;
+  text-decoration: none;
+}
+#button a:visited {
+  color: #203C54;
+  text-decoration: none;
 }
 
 nav {
   background-color: #203C54;
-  color: white;
+  color: #ffffff;
   display: flex;
   flex-direction: row;
+  justify-content: space-between;
+  align-content: center;
+  padding: 1rem;
+}
+nav ul {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  padding: 1rem;
+  justify-content: space-between;
+  font-family: "League Spartan";
+  font-size: 1.125rem;
+}
+nav a {
+  color: #ffffff;
+}
+nav a:hover {
+  color: #FFA435;
+  font-weight: bold;
 }
 
 header {
@@ -50,4 +85,33 @@ header {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
+}
+header h1 {
+  text-align: center;
+}
+header img {
+  width: 100%;
+}
+
+.home {
+  padding: 2.5rem;
+}
+
+.overcrowded-shelters {
+  background-color: #203C54;
+  color: #ffffff;
+  padding: 2.5rem;
+}
+
+.why-it-matters {
+  padding: 2.5rem;
+}
+
+.how-you-help {
+  padding: 2.5rem;
+}
+
+.join-us {
+  padding: 2.5rem;
 }/*# sourceMappingURL=style.css.map */

@@ -3,12 +3,19 @@
 $navy: #203C54;
 $orange: #FFA435;
 $cyan: #3FCFFF;
-$white: #ffffff
+$white: #ffffff;
+$main-padding: 2.5rem;
+
+body {
+    margin: 0;
+    padding: 0;
+}
 
 h1 {
-    font-family: 'Chewy';
+    font-family: 'Chewy', sans-serif;
     font-size: 6.25rem;
     text-transform: uppercase;
+    color: $navy;
 }
 
 h2 {
@@ -30,11 +37,17 @@ p {
 
 #button {
     background-color: $white;
-    color: $navy;
-    border-radius: 1.125rem;
+    padding: 1rem;
+    border: .25rem solid $orange;
+    border-radius: 2rem;
     display: flex;
     justify-content: center;
     align-content: center;
+
+    &:hover {
+        background-color: $orange;
+        color: $white;
+    }
 
     a {
     font-family: 'League Spartan', sans-serif;
@@ -43,16 +56,11 @@ p {
     font-weight: 700;
     color: $navy;
     text-decoration: none;
-    }
 
-    a:visited {
+    &:visited {
         color: $navy;
         text-decoration: none;
     }
-
-    a:hover {
-        color: $orange;
-        text-decoration: none;
     }
 }
 
@@ -62,8 +70,28 @@ nav {
     color: $white;
     display: flex;
     flex-direction: row;
-    justify-content: center;
+    justify-content: space-between;
     align-content: center;
+    padding: 1rem;
+
+    ul {
+        display: flex;
+        flex-direction: row;
+        list-style-type: none;
+        padding: 1rem;
+        justify-content: space-between;
+        font-family: 'League Spartan';
+        font-size: 1.125rem;
+    }
+
+    a {
+        color: $white;
+        &:hover {
+            color: $orange;
+            font-weight: bold;
+        }
+        
+    }
 }
 
 header {
@@ -71,4 +99,35 @@ header {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
+
+    h1 {
+        text-align: center;
+    }
+
+    img {
+        width: 100%;
+    }
+}
+
+.home {
+    padding: $main-padding;
+}
+
+.overcrowded-shelters {
+    background-color: $navy;
+    color: $white;
+    padding: $main-padding;
+}
+
+.why-it-matters {
+    padding: $main-padding;
+}
+
+.how-you-help {
+    padding: $main-padding;
+}
+
+.join-us {
+    padding: $main-padding;
 }
