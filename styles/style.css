@@ -61,14 +61,14 @@ nav {
   flex-direction: row;
   justify-content: space-between;
   align-content: center;
-  padding: 1rem;
+  padding: 2.5rem;
 }
 nav ul {
   display: flex;
   flex-direction: row;
   list-style-type: none;
   padding: 1rem;
-  justify-content: space-between;
+  gap: 2rem;
   font-family: "League Spartan";
   font-size: 1.125rem;
 }
@@ -96,6 +96,32 @@ header img {
 
 .home {
   padding: 2.5rem;
+  display: flex;
+  flex-direction: row;
+}
+.home .home-cards {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: #3FCFFF 0.75rem solid;
+  padding: 1rem;
+}
+.home .home-cards .larger {
+  margin: 0;
+  font-size: 4.5rem;
+  text-transform: uppercase;
+  font-family: "Chewy";
+}
+.home .home-cards .smaller {
+  margin: 0;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  font-family: "League Spartan";
+  padding: 1rem 0;
+}
+.home .home-text {
+  padding: 0 0 0 1rem;
 }
 
 .overcrowded-shelters {
