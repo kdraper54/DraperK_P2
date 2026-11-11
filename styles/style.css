@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Chewy&family=League+Spartan:wght@100..900&display=swap");
+h1 {
+  font-family: "Chewy";
+  font-size: 6.25rem;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-family: "Chewy";
+  font-size: 3.125rem;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-family: "Chewy";
+  font-size: 2.8125rem;
+  text-transform: uppercase;
+}
+
+p {
+  font-family: "League Spartan";
+  font-size: 1.125rem;
+}
+
+#button {
+  background-color: #FFA435;
+  color: #203C54;
+  border-radius: 1.125rem;
+  width: 10rem;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+}
+#button a {
+  font-family: "League Spartan";
+  font-size: 1.125rem;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+nav {
+  background-color: #203C54;
+  color: white;
+  display: flex;
+  flex-direction: row;
+}
+
+header {
+  background-color: #3FCFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}/*# sourceMappingURL=style.css.map */
