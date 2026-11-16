@@ -2,8 +2,7 @@
 body {
   margin: 0;
   padding: 0;
-  background-image: url(../media/pawtrail.svg);
-  width: 100%;
+  position: relative;
 }
 
 h1 {
@@ -96,10 +95,23 @@ header img {
   width: 100%;
 }
 
+#paw-trail {
+  background-image: url("../media/pawtrail.svg");
+  background-size: 100% auto;
+  position: absolute;
+  top: 52.5rem;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.3;
+}
+
 .home {
   padding: 2.5rem;
   display: flex;
   flex-direction: row;
+  height: 31rem;
 }
 .home .home-cards {
   display: flex;
@@ -131,6 +143,10 @@ header img {
   color: #ffffff;
   padding: 2.5rem;
 }
+.overcrowded-shelters #paw-trail {
+  position: relative;
+  z-index: 1;
+}
 
 .why-it-matters {
   padding: 2.5rem;
@@ -138,6 +154,8 @@ header img {
 
 .how-you-help {
   padding: 2.5rem;
+  background-color: #203C54;
+  color: #ffffff;
 }
 
 .join-us {
