@@ -41,6 +41,7 @@ p {
   display: flex;
   justify-content: center;
   align-content: center;
+  width: 15.9375rem;
 }
 #button:hover {
   background-color: #FFA435;
