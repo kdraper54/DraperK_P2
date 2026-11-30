@@ -17,23 +17,27 @@ h1 {
     font-size: 6.25rem;
     text-transform: uppercase;
     color: $navy;
+    margin: 0;
 }
 
 h2 {
     font-family: 'Chewy';
     font-size: 3.125rem;
     text-transform: uppercase;
+    margin: 0;
 }
 
 h3 {
     font-family: 'Chewy';
     font-size: 2.8125rem;
     text-transform: uppercase;
+    margin: 0;
 }
 
 p {
     font-family: 'League Spartan';
     font-size: 1.125rem;
+    margin: 0;
 }
 
 #button {
@@ -127,7 +131,7 @@ header {
     padding: $main-padding;
     display: flex;
     flex-direction: row;
-    height: 31rem;
+    height: 20rem;
 
     .home-cards {
         display: flex;
@@ -180,4 +184,76 @@ header {
 
 .join-us {
     padding: $main-padding;
+}
+
+.form {
+    background-color: $navy;
+    color: $white;
+    font-family: 'League Spartan';
+    padding: $main-padding;
+}
+
+.field {
+    background-color: $navy;
+    color: $white;
+    font-family: 'League Spartan';
+    padding: .5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    
+    input {
+        padding: .5rem;
+    }
+}
+
+.submit-button {
+    background: $white;
+    font-family: 'chewy';
+    padding: 1rem 4rem;
+    color: $navy;
+    text-decoration: none;
+    outline: .3125rem solid $cyan;
+
+    &:hover {
+        font-size: 1.125rem;
+        color: $cyan;
+    }
+}
+
+#top-button {
+    color: $navy;
+    background-color: $white;
+    text-decoration: underline;
+    font-size: 1rem;
+
+    &:hover {
+        font-size: 1.125rem;
+        font-weight: bold;
+    }
+}
+
+footer {
+    background-color: $navy;
+    color: $white;
+    display: flex;
+    flex-direction: row;
+    font-size: 1.125rem;
+    margin: 0;
+    padding: 0;
+
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-nav .footer-terms {
+        display: flex;
+        flex-direction: row;
+    }
+
+    li {
+        &:hover {
+            font-weight: bold;
+        }
+    }
 }

@@ -29,13 +29,16 @@
                 <section class="home-cards">
                     <h2 class="larger">4.74</h2>
                     <h3 class="smaller">million</h3>
-                    <p>dogs & cats entered shelters in 2025</p>
+                    <p>dogs &amp; cats entered shelters in 2025</p>
                 </section>
                 <section class="home-text">
                     <h2>Every pet deserves a second chance</h2>
                     <p>Every year, millions of dogs and cats enter animal shelters across the United States. While many find loving families, others never get that opportunity. Best Friends Animal Society works alongside shelters, rescue groups, and communities to help more pets leave shelters alive.</p>
                     <br>
                     <p>Through adoption, fostering, volunteering, and community support, we can help create a future where every healthy and treatable shelter pet has the chance to find a home.</p>
+                    <div id="button">
+                        <a href="#">See Why They Need Us</a>
+                    </div>
                 </section>
             </section>
             <section class="overcrowded-shelters">
@@ -73,9 +76,66 @@
                 <p>Sign up to stay informed about the lifesaving work being done for dogs and cats across the country. Discover inspiring rescue stories, learn about adoption and fostering, and explore opportunities to make a difference in your community.</p>
                 <section class="form">
                     <h4>We'd love to hear more from you!</h4>
+                <section class="enter-name">
+                    <div class="field">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your full name...">
+                    </div>
+                    <div class="field">
+                        <label>Email Address</label>
+                        <input type="text" placeholder="Enter your email address...">
+                    </div>
+                    <div class="field">
+                        <label>Confirm Your Email Address</label>
+                        <input type="text" placeholder="Confirm your email address...">
+                    </div>
+                    <div class="field">
+                        <label>Mailing Address</label>
+                        <input type="text" placeholder="Enter your mailing address...">
+                    </div>
+                    <div class="field">
+                        <label>City</label>
+                        <input type="text" placeholder="Enter the mailing address city...">
+                    </div>
+                    <div class="field small">
+                        <label>State</label>
+                        <input type="text" placeholder="Enter the mailing address state...">
+                    </div>
+                    <div class="field small">
+                        <label>Zip Code</label>
+                        <input type="text" placeholder="Enter your mailing address zipcode...">
+                    </div>
+                    <div class="field">
+                        <label>Phone Address</label>
+                        <input type="text" placeholder="Enter your phone number...">
+                    </div>
+                    <div class="agreement-terms">
+                        <input type="checkbox" id="agree">
+                        <label>I agree to Best Friends using the information provided to respond to my enquiry.</label>
+                    </div>
                 </section>
             </section>
-            <div id="paw-trail"></div>
+        <a href="#" class="submit-button">Submit</a>
+        <button onclick="typeFunction()" id="top-button" title="Go to top">Back to Top</button>
+        <div id="paw-trail"></div>
+        <footer class="footer">
+            <img src="./media/BestFriendsLogo.svg">
+            <nav>
+                <ul class="footer-nav">
+                    <li>Home</li>
+                    <li>Overcrowded Shelters</li>
+                    <li>Why it Matters</li>
+                    <li>How you can Help</li>
+                    <li>Join Us</li>
+                </ul>
+                <ul class="footer-terms">
+                    <li>Terms</li>
+                    <li>Privacy</li>
+                    <li>Conditions</li>
+                </ul>
+            </nav>
+        </footer>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>
