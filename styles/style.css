@@ -286,6 +286,8 @@ header img {
   background-color: #203C54;
   color: #FFF9F2;
   padding: 3rem;
+  border-radius: 50px;
+  overflow: hidden;
 }
 .why-it-matters .progress-bar .top-text {
   display: flex;
@@ -294,9 +296,11 @@ header img {
   justify-content: space-between;
 }
 .why-it-matters .progress-bar .bar {
-  border-radius: 100%;
-  width: 100%;
-  color: #FFA435;
+  width: 84%;
+  height: 100%;
+  background-color: #FFA435;
+  height: 2.5rem;
+  margin: 1rem 0;
 }
 
 .how-you-help {
@@ -336,6 +340,7 @@ header img {
   align-items: center;
   justify-content: center;
   gap: 1rem;
+  border-radius: 1rem;
 }
 .how-you-help .help-cards .left .million, .how-you-help .help-cards .right .million {
   font-size: 1.25rem;
@@ -423,4 +428,173 @@ footer .footer-nav .footer-terms {
 }
 footer li:hover {
   font-weight: bold;
+}
+
+.email-header {
+  background-image: url(../media/email/email-header-background.jpg);
+  padding: 2.5rem;
+  background-size: 100%;
+}
+.email-header .filled-button {
+  border: 0.25rem solid #FFA435;
+  font-family: "League Spartan";
+  text-transform: uppercase;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  background-color: #FFF9F2;
+  color: #203C54;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+.email-header .email-h1 {
+  font-family: "League Spartan";
+  text-transform: uppercase;
+  color: #FFF9F2;
+  font-size: 1.5625rem;
+}
+.email-header h1 {
+  color: #FFA435;
+}
+
+.email-section1 {
+  padding: 2.5rem;
+  background-image: url(../media/email/email-section1-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.email-section1 h2 {
+  color: #203C54;
+}
+.email-section1 h2 .orange {
+  color: #FFA435;
+}
+.email-section1 p {
+  color: #203C54;
+  line-height: 1.5rem;
+}
+.email-section1 .email-section1-text {
+  padding: 3rem 0 3rem 25rem;
+}
+
+.email-section2 {
+  background-image: url(../media/email/email-section2-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 2.5rem;
+}
+.email-section2 .email-sec2-text {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  color: #203C54;
+}
+.email-section2 .email-sec2-text p {
+  line-height: 1.5rem;
+}
+.email-section2 .email-sec2-text .underline {
+  text-decoration: underline;
+}
+.email-section2 .email-sec2-cards .email-indi-card {
+  border: 0.5rem solid #3FCFFF;
+  color: #203C54;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+.email-section2 .email-sec2-cards .email-indi-card .h3-email {
+  font-size: 1rem;
+  font-family: "League Spartan";
+}
+.email-section2 .email-sec2-cards {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  margin: 1rem;
+}
+
+.email-section3 {
+  padding: 2.5rem;
+  background-image: url(../media/email/email-section3-background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #203C54;
+  padding: 0 0 11.5rem 0;
+}
+.email-section3 .email-section3-cards {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  margin: 1rem;
+}
+.email-section3 .email-section3-cards .email-sec3-indi-card {
+  background-color: #203C54;
+  border: 0.5rem solid #203C54;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+.email-section3 .email-section3-cards .email-sec3-indi-card .email-sec3-topcard {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+.email-section3 .email-section3-cards .email-sec3-indi-card .email-sec3-topcard img {
+  width: 65%;
+  height: auto;
+}
+.email-section3 .email-section3-cards .email-sec3-indi-card .email-sec3-btmcard {
+  background-color: #FFF9F2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+.email-section3 .email-section3-cards .email-sec3-indi-card .email-sec3-btmcard p {
+  font-size: 0.9rem;
+  color: #203C54;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin: 0;
+  background-color: #FFF9F2;
+}
+.email-section3 .email-section3-cards .email-sec3-indi-card .email-sec3-btmcard img {
+  width: 1.5rem;
+  height: auto;
+  image-resolution: 100;
+}
+
+.email-footer {
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem;
+}
+.email-footer .email-footer-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.email-footer .email-footer-top .email-socials img {
+  width: 15%;
+  height: auto;
+  padding: 0.5rem;
+}
+.email-footer .email-footer-bottom .email-footer-locate {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  text-align: center;
+  padding: 1rem;
+}
+.email-footer .footer-divider {
+  width: 100%;
+  border: none;
+  border-top: 2px solid #FFF9F2;
+  margin: 1.5rem 0;
+  flex-shrink: 0;
 }/*# sourceMappingURL=style.css.map */
