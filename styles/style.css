@@ -336,6 +336,7 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 2rem;
+    text-align: center;
   }
   .how-you-help ul {
     display: flex;
@@ -346,6 +347,25 @@ body {
   }
   .how-you-help h2 {
     order: 1;
+    color: #FFF9F2;
+  }
+  .how-you-help .help-cards {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+  }
+  .how-you-help .help-cards .left, .how-you-help .help-cards .right {
+    background-color: #FFF9F2;
+    color: #203C54;
+    border-radius: 1.5626rem;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: left;
   }
 }
 @media screen and (min-width: 1220px) {

@@ -403,6 +403,7 @@ body {
         flex-direction: column;
         align-items: center;
         gap: 2rem;
+        text-align: center;
 
         ul {
             display: flex;
@@ -414,6 +415,27 @@ body {
 
         h2 {
             order: 1;
+            color: $white;
+        }
+
+        .help-cards {
+            order: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            width: 100%;
+
+            .left, .right {
+                background-color: $white;
+                color: $navy;
+                border-radius: 1.5626rem;
+                padding: 1.5rem;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 1.5rem;
+                text-align: left;
+            }
         }
     }
 }
