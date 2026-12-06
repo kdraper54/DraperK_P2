@@ -332,6 +332,10 @@ body {
     background-color: #203C54;
     color: #FFF9F2;
     padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
   }
   .how-you-help ul {
     display: flex;
