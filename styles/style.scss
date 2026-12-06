@@ -490,6 +490,23 @@ body {
         }
     }
     }
+
+    .join-us {
+        padding: $main-padding;
+
+        h2 {
+            color: $navy;
+            padding: 2rem 0;
+        }
+
+        p {
+            line-height: 1.5rem;
+        }
+    }
+
+    .form {
+        padding: $main-padding;
+    }
 }
 
 // DESKTOP

@@ -409,6 +409,19 @@ body {
   .how-you-help .help-list li {
     padding: 0.75rem;
   }
+  .join-us {
+    padding: 2.5rem;
+  }
+  .join-us h2 {
+    color: #203C54;
+    padding: 2rem 0;
+  }
+  .join-us p {
+    line-height: 1.5rem;
+  }
+  .form {
+    padding: 2.5rem;
+  }
 }
 @media screen and (min-width: 1220px) {
   h1 {
