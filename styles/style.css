@@ -220,6 +220,9 @@ body {
   }
   .overcrowded-shelters #button {
     order: 6;
+    display: flex;
+    justify-content: center;
+    align-content: center;
   }
   .overcrowded-cards {
     order: 3;
@@ -231,6 +234,16 @@ body {
   .overcrowded-cards .overcrowded-indi-cards {
     width: 100%;
     box-sizing: border-box;
+    background-color: #FFF9F2;
+    color: #203C54;
+    border-radius: 1.5625rem;
+    padding: 1rem;
+  }
+  .overcrowded-cards .overcrowded-indi-cards .divider {
+    width: 75%;
+  }
+  .overcrowded-cards .overcrowded-indi-cards h2.larger {
+    color: #203C54;
   }
   .overcrowded-cards .overcrowded-indi-cards:last-child {
     grid-column: span 2;
@@ -242,6 +255,12 @@ body {
     align-items: center;
     gap: 1.5rem;
     margin: 2rem 0;
+    background-color: #FFF9F2;
+    color: #203C54;
+    border-radius: 1.5625rem;
+  }
+  .horizontal-section h2 {
+    color: #203C54;
   }
   .horizontal-section .horizontal-indi-card {
     width: 50%;
@@ -249,6 +268,70 @@ body {
   .horizontal-section p {
     text-align: center;
     width: 100%;
+  }
+  .why-it-matters {
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .why-it-matters .why-cards {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .why-it-matters .why-cards .divider {
+    border: none;
+    border-top: 0.125rem solid #203C54;
+    margin: 1.5rem 0;
+    width: 80%;
+  }
+  .why-it-matters .why-cards .why-top, .why-it-matters .why-cards .why-btm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    width: 12.1875rem;
+    height: 100%;
+    border: #3FCFFF 0.5rem solid;
+    margin: 1rem;
+  }
+  .why-it-matters .why-cards .why-top p, .why-it-matters .why-cards .why-btm p {
+    text-align: center;
+    line-height: 1.5rem;
+  }
+  .why-it-matters .why-top-text {
+    margin: 1rem 2rem;
+  }
+  .why-it-matters .why-top-text h2 {
+    font-size: 2.75rem;
+    color: #203C54;
+  }
+  .why-it-matters .why-top-text p {
+    line-height: 1.5rem;
+  }
+  .why-it-matters .why-top-text #button {
+    margin: 1rem 0;
+  }
+  .why-it-matters .progress-bar {
+    background-color: #203C54;
+    color: #FFF9F2;
+    padding: 3rem;
+    border-radius: 50px;
+    overflow: hidden;
+  }
+  .why-it-matters .progress-bar .top-text {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .why-it-matters .progress-bar .bar {
+    width: 84%;
+    height: 100%;
+    background-color: #FFA435;
+    height: 2.5rem;
+    margin: 1rem 0;
   }
 }
 @media screen and (min-width: 1220px) {

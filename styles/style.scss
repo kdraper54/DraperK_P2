@@ -264,6 +264,9 @@ body {
         
         #button {
             order: 6;
+            display: flex;
+            justify-content: center;
+            align-content: center;
         }
     }
 
@@ -277,6 +280,18 @@ body {
         .overcrowded-indi-cards {
             width: 100%;
             box-sizing: border-box;
+            background-color: $white;
+            color: $navy;
+            border-radius: 1.5625rem;
+            padding: 1rem;
+
+            .divider {
+                width: 75%;
+            }
+
+            h2.larger {
+                color: $navy;
+            }
 
             &:last-child {
                 grid-column: span 2;
@@ -291,6 +306,13 @@ body {
         align-items: center;
         gap: 1.5rem;
         margin: 2rem 0;
+        background-color: $white;
+        color: $navy;
+        border-radius: 1.5625rem;
+
+        h2 {
+            color: $navy;
+        }
 
         .horizontal-indi-card {
             width: 50%;
@@ -301,6 +323,38 @@ body {
             width: 100%;
         }
     }
+
+    .why-it-matters {
+        padding: $main-padding;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+
+        .why-matters-text {
+        display: contents;
+        }
+
+        .why-top-text {
+            order: 1;
+            width: 100%;
+            text-align: left;
+        }
+
+        .why-cards {
+            order: 2;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            gap: 1rem;
+
+            .why-top .why-btm {
+                width: 100%;
+                height: auto;
+                box-sizing: border-box;
+                text-align: center;
+                padding: 1.5rem;
+            }
+        }
 }
 
 // DESKTOP
