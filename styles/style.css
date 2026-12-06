@@ -207,6 +207,10 @@ body {
     order: 2;
     color: #FFF9F2;
   }
+  .overcrowded-shelters h2.every-smaller {
+    font-family: "League Spartan";
+    font-weight: 400;
+  }
   .overcrowded-shelters p {
     order: 4;
     margin: 0 0 1.5rem 0;
@@ -224,10 +228,25 @@ body {
     gap: 1.5rem;
     margin: 2rem 0;
   }
-  .overcrowded-cards .horizontal-indi-card {
+  .overcrowded-cards .overcrowded-indi-cards {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .overcrowded-cards .overcrowded-indi-cards:last-child {
+    grid-column: span 2;
+  }
+  .horizontal-section {
+    order: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+  .horizontal-section .horizontal-indi-card {
     width: 50%;
   }
-  .overcrowded-cards p {
+  .horizontal-section p {
     text-align: center;
     width: 100%;
   }

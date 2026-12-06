@@ -246,6 +246,11 @@ body {
         h2 {
             order: 2;
             color: $white;
+
+            &.every-smaller {
+                font-family: 'League Spartan';
+                font-weight: 400;
+            }
         }
 
         p {
@@ -269,6 +274,24 @@ body {
         gap: 1.5rem;
         margin: 2rem 0;
 
+        .overcrowded-indi-cards {
+            width: 100%;
+            box-sizing: border-box;
+
+            &:last-child {
+                grid-column: span 2;
+            }
+        }
+    }
+
+    .horizontal-section {
+        order: 5;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        margin: 2rem 0;
+
         .horizontal-indi-card {
             width: 50%;
         }
@@ -278,8 +301,6 @@ body {
             width: 100%;
         }
     }
-
-
 }
 
 // DESKTOP
