@@ -234,83 +234,52 @@ body {
         padding: $main-padding;
         display: flex;
         flex-direction: column;
+        text-align: center;
     
         .overcrowded-text {
-            padding: 0 $main-padding;
-            p{
-                line-height: 1.75rem;
+            display: contents;
+            .every-smaller {
+                order: 1;
             }
         }
-    
-        #button {
-            margin: 1rem 0;
-        }
-    
+
         h2 {
-            color: $cyan;
-            padding: 1rem 0;
-        }
-    
-        .every-smaller {
-            font-family: 'League Spartan';
+            order: 2;
             color: $white;
-            font-size: 1.875rem;
-            padding: 1rem 0;
         }
-    
-        .overcrowded-cards {
-            display: flex;
-            flex-direction: row;
-            margin: 3rem 2rem;
+
+        p {
+            order: 4;
+            margin: 0 0 1.5rem 0;
         }
-    
-        .divider {
-            border: none;
-            border-top: .125rem solid $navy;
-            margin: 1rem 0;
+
+        br {
+            display: none;
         }
-    
-        .overcrowded-indi-cards{
-            background-color: $white;
-            color: $navy;
-            border-radius: 10%;
-            padding: 2rem;
-            justify-content: center;
-            align-content: center;
-            margin: 1rem 1rem 0 1rem;
-            height: 9rem;
-    
-            h2, p {
-                color: $navy;
-                text-align: center;
-            }
-    
-            .larger {
-                padding: 0;
-            }
-        }
-    
-        .horizontal-section {
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            gap: 1rem;
-    
-            .horizontal-indi-card {
-                background-color: $white;
-                color: $navy;
-                border-radius: 15%;
-                padding: 1rem;
-                margin-left: 3rem;
-                width: 15.1875rem;
-                display: flex;
-                justify-content: center;
-                h2 {
-                    color: $navy;
-                }
-            }
+        
+        #button {
+            order: 6;
         }
     }
+
+    .overcrowded-cards {
+        order: 3;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+        margin: 2rem 0;
+
+        .horizontal-indi-card {
+            width: 50%;
+        }
+
+        p {
+            text-align: center;
+            width: 100%;
+        }
+    }
+
+
 }
 
 // DESKTOP

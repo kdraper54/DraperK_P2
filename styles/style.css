@@ -195,71 +195,41 @@ body {
     padding: 2.5rem;
     display: flex;
     flex-direction: column;
-  }
-  .overcrowded-shelters .overcrowded-text {
-    padding: 0 2.5rem;
-  }
-  .overcrowded-shelters .overcrowded-text p {
-    line-height: 1.75rem;
-  }
-  .overcrowded-shelters #button {
-    margin: 1rem 0;
-  }
-  .overcrowded-shelters h2 {
-    color: #3FCFFF;
-    padding: 1rem 0;
-  }
-  .overcrowded-shelters .every-smaller {
-    font-family: "League Spartan";
-    color: #FFF9F2;
-    font-size: 1.875rem;
-    padding: 1rem 0;
-  }
-  .overcrowded-shelters .overcrowded-cards {
-    display: flex;
-    flex-direction: row;
-    margin: 3rem 2rem;
-  }
-  .overcrowded-shelters .divider {
-    border: none;
-    border-top: 0.125rem solid #203C54;
-    margin: 1rem 0;
-  }
-  .overcrowded-shelters .overcrowded-indi-cards {
-    background-color: #FFF9F2;
-    color: #203C54;
-    border-radius: 10%;
-    padding: 2rem;
-    justify-content: center;
-    align-content: center;
-    margin: 1rem 1rem 0 1rem;
-    height: 9rem;
-  }
-  .overcrowded-shelters .overcrowded-indi-cards h2, .overcrowded-shelters .overcrowded-indi-cards p {
-    color: #203C54;
     text-align: center;
   }
-  .overcrowded-shelters .overcrowded-indi-cards .larger {
-    padding: 0;
+  .overcrowded-shelters .overcrowded-text {
+    display: contents;
   }
-  .overcrowded-shelters .horizontal-section {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 1rem;
+  .overcrowded-shelters .overcrowded-text .every-smaller {
+    order: 1;
   }
-  .overcrowded-shelters .horizontal-section .horizontal-indi-card {
-    background-color: #FFF9F2;
-    color: #203C54;
-    border-radius: 15%;
-    padding: 1rem;
-    margin-left: 3rem;
-    width: 15.1875rem;
-    display: flex;
-    justify-content: center;
+  .overcrowded-shelters h2 {
+    order: 2;
+    color: #FFF9F2;
   }
-  .overcrowded-shelters .horizontal-section .horizontal-indi-card h2 {
-    color: #203C54;
+  .overcrowded-shelters p {
+    order: 4;
+    margin: 0 0 1.5rem 0;
+  }
+  .overcrowded-shelters br {
+    display: none;
+  }
+  .overcrowded-shelters #button {
+    order: 6;
+  }
+  .overcrowded-cards {
+    order: 3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+  .overcrowded-cards .horizontal-indi-card {
+    width: 50%;
+  }
+  .overcrowded-cards p {
+    text-align: center;
+    width: 100%;
   }
 }
 @media screen and (min-width: 1220px) {
