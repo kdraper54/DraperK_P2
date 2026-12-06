@@ -328,33 +328,90 @@ body {
         padding: $main-padding;
         display: flex;
         flex-direction: column;
-        gap: 1.5rem;
+        gap: 2rem;
 
         .why-matters-text {
-        display: contents;
-        }
+                display: contents;
 
-        .why-top-text {
-            order: 1;
-            width: 100%;
-            text-align: left;
+            .why-top-text {
+                order: 1;
+                text-align: left;
+            
+                h2 {
+                    color: $navy;
+                    margin: 0 0 1rem 0;
+                }
+
+                p {
+                    line-height: 2rem;
+                }
+            }
+
+        .progress-bar {
+            order: 3;
+            background-color: $navy;
+            color: $white;
+            border-radius: 1.5625rem;
+            padding: 1.5rem;
+
+            .top-text {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .bar {
+                width: 100%;
+                height: 1.5rem;
+                border-radius: 1.5625rem;
+                margin: 1rem 0;
+                background-color: $orange;
+            }
+        }
         }
 
         .why-cards {
             order: 2;
             display: flex;
             flex-direction: column;
-            width: 100%;
             gap: 1rem;
 
-            .why-top .why-btm {
-                width: 100%;
-                height: auto;
-                box-sizing: border-box;
-                text-align: center;
+            .why-top, .why-btm {
+                border: .3rem solid $cyan;
+                border-radius: .5rem;
                 padding: 1.5rem;
+                text-align: center;
+                color: $navy;
+
+                p {
+                    line-height: 2rem;
+                }
+
+                .divider {
+                    width: 85%;
+                    margin: 1rem auto;
+                }
             }
         }
+    }
+
+    .how-you-help {
+        background-color: $navy;
+        color: $white;
+        padding: $main-padding;
+
+        ul {
+            display: flex;
+            flex-direction: row;
+            gap: 1rem;
+            list-style: none;
+            font-family: 'League Spartan';
+        }
+
+        h2 {
+            order: 1;
+        }
+    }
 }
 
 // DESKTOP

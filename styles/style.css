@@ -273,65 +273,75 @@ body {
     padding: 2.5rem;
     display: flex;
     flex-direction: column;
+    gap: 2rem;
   }
-  .why-it-matters .why-cards {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+  .why-it-matters .why-matters-text {
+    display: contents;
   }
-  .why-it-matters .why-cards .divider {
-    border: none;
-    border-top: 0.125rem solid #203C54;
-    margin: 1.5rem 0;
-    width: 80%;
+  .why-it-matters .why-matters-text .why-top-text {
+    order: 1;
+    text-align: left;
   }
-  .why-it-matters .why-cards .why-top, .why-it-matters .why-cards .why-btm {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem 1.5rem;
-    width: 12.1875rem;
-    height: 100%;
-    border: #3FCFFF 0.5rem solid;
-    margin: 1rem;
-  }
-  .why-it-matters .why-cards .why-top p, .why-it-matters .why-cards .why-btm p {
-    text-align: center;
-    line-height: 1.5rem;
-  }
-  .why-it-matters .why-top-text {
-    margin: 1rem 2rem;
-  }
-  .why-it-matters .why-top-text h2 {
-    font-size: 2.75rem;
+  .why-it-matters .why-matters-text .why-top-text h2 {
     color: #203C54;
+    margin: 0 0 1rem 0;
   }
-  .why-it-matters .why-top-text p {
-    line-height: 1.5rem;
+  .why-it-matters .why-matters-text .why-top-text p {
+    line-height: 2rem;
   }
-  .why-it-matters .why-top-text #button {
-    margin: 1rem 0;
-  }
-  .why-it-matters .progress-bar {
+  .why-it-matters .why-matters-text .progress-bar {
+    order: 3;
     background-color: #203C54;
     color: #FFF9F2;
-    padding: 3rem;
-    border-radius: 50px;
-    overflow: hidden;
+    border-radius: 1.5625rem;
+    padding: 1.5rem;
   }
-  .why-it-matters .progress-bar .top-text {
+  .why-it-matters .why-matters-text .progress-bar .top-text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .why-it-matters .why-matters-text .progress-bar .bar {
+    width: 100%;
+    height: 1.5rem;
+    border-radius: 1.5625rem;
+    margin: 1rem 0;
+    background-color: #FFA435;
+  }
+  .why-it-matters .why-cards {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .why-it-matters .why-cards .why-top, .why-it-matters .why-cards .why-btm {
+    border: 0.3rem solid #3FCFFF;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    text-align: center;
+    color: #203C54;
+  }
+  .why-it-matters .why-cards .why-top p, .why-it-matters .why-cards .why-btm p {
+    line-height: 2rem;
+  }
+  .why-it-matters .why-cards .why-top .divider, .why-it-matters .why-cards .why-btm .divider {
+    width: 85%;
+    margin: 1rem auto;
+  }
+  .how-you-help {
+    background-color: #203C54;
+    color: #FFF9F2;
+    padding: 2.5rem;
+  }
+  .how-you-help ul {
     display: flex;
     flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
+    gap: 1rem;
+    list-style: none;
+    font-family: "League Spartan";
   }
-  .why-it-matters .progress-bar .bar {
-    width: 84%;
-    height: 100%;
-    background-color: #FFA435;
-    height: 2.5rem;
-    margin: 1rem 0;
+  .how-you-help h2 {
+    order: 1;
   }
 }
 @media screen and (min-width: 1220px) {
