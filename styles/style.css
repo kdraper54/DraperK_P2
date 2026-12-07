@@ -78,6 +78,7 @@ body {
   }
   nav a {
     color: #FFF9F2;
+    text-decoration: none;
   }
   nav a:hover {
     color: #FFA435;
@@ -470,6 +471,7 @@ body {
     background-image: url(../media/email/email-section1-background.jpg);
     background-size: cover;
     background-repeat: no-repeat;
+    height: 20rem;
   }
   .email-section1 h2 {
     color: #203C54;
@@ -593,6 +595,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    padding: 3.5rem 0 0 0;
   }
   .email-footer .email-footer-top .email-socials img {
     width: 15%;
@@ -605,6 +608,13 @@ body {
     justify-content: space-between;
     text-align: center;
     padding: 1rem;
+  }
+  .email-footer .email-footer-bottom p {
+    line-height: 1.5rem;
+    text-align: center;
+  }
+  .email-footer .email-footer-bottom > p {
+    padding: 1rem 0 0 0;
   }
   .email-footer .footer-divider {
     width: 100%;
@@ -1201,7 +1211,7 @@ body {
     line-height: 1.5rem;
   }
   .email-section1 .email-section1-text {
-    padding: 3rem 0 3rem 25rem;
+    padding: 3rem 0 3rem 13rem;
   }
   .email-section2 {
     background-image: url(../media/email/email-section2-background.jpg);
@@ -1251,8 +1261,9 @@ body {
   }
   .email-section3 img[src="./media/Dogborder.svg"] {
     position: relative;
-    transform: translateY(3.5rem);
+    transform: translateY(2.5rem);
     z-index: 10;
+    width: 150%;
   }
   .email-section3 .email-section3-cards {
     width: 100%;
@@ -1312,6 +1323,13 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    gap: 1rem;
+  }
+  .email-footer .email-footer-top .email-socials {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
   }
   .email-footer .email-footer-top .email-socials img {
     width: 15%;
@@ -1323,13 +1341,19 @@ body {
     flex-direction: row;
     justify-content: space-between;
     text-align: center;
+    padding: 0;
+    line-height: 2rem;
+  }
+  .email-footer .email-footer-bottom > p {
+    line-height: 1.5rem;
+    text-align: center;
     padding: 1rem;
   }
   .email-footer .footer-divider {
     width: 100%;
     border: none;
     border-top: 2px solid #FFF9F2;
-    margin: 1.5rem 0;
+    margin: 0;
     flex-shrink: 0;
   }
 }/*# sourceMappingURL=style.css.map */

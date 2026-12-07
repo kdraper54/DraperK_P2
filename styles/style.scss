@@ -96,6 +96,7 @@ nav {
 
     a {
         color: $white;
+        text-decoration: none;
         &:hover {
             color: $orange;
             font-weight: bold;
@@ -554,8 +555,9 @@ footer {
 .email-section1 {
     padding: $main-padding;
     background-image: url(../media/email/email-section1-background.jpg);
-    background-size: cover;
+    background-size:cover;
     background-repeat: no-repeat;
+    height: 20rem;
 
     h2 {
         color: $navy;
@@ -697,6 +699,7 @@ footer {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
+        padding: 3.5rem 0 0 0;
 
         .email-socials {
             img {
@@ -713,6 +716,15 @@ footer {
             justify-content: space-between;
             text-align: center;
             padding: 1rem;
+        }
+
+        p{
+            line-height: 1.5rem;
+            text-align: center;
+        }
+
+        >p{
+            padding: 1rem 0 0 0;
         }
     }
 
@@ -1420,7 +1432,7 @@ footer {
     }
 
     .email-section1-text {
-        padding: 3rem 0 3rem 25rem;
+        padding: 3rem 0 3rem 13rem;
     }
 }
 
@@ -1477,8 +1489,9 @@ footer {
 
     img[src="./media/Dogborder.svg"] {
         position: relative;
-        transform: translateY(3.5rem);
+        transform: translateY(2.5rem);
         z-index: 10;
+        width: 150%;
     }
 
     .email-section3-cards {
@@ -1547,8 +1560,14 @@ footer {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
+        gap: 1rem;
 
         .email-socials {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+
             img {
                 width: 15%;
                 height: auto;
@@ -1562,6 +1581,13 @@ footer {
             flex-direction: row;
             justify-content: space-between;
             text-align: center;
+            padding: 0;
+            line-height: 2rem;
+        }
+
+        >p{
+            line-height: 1.5rem;
+            text-align: center;
             padding: 1rem;
         }
     }
@@ -1570,7 +1596,7 @@ footer {
         width: 100%;
         border: none;
         border-top: 2px solid $white;
-        margin: 1.5rem 0;
+        margin:0;
         flex-shrink: 0;
     }
 }
