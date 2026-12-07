@@ -31,11 +31,11 @@ function createPaws(startX, startY, endX, endY, count, angle) {
 
 createPaws(96, 0, 96, 19, 20, 180);
 createPaws(96, 19, 3, 19, 30, 270);
-createPaws(3, 19, 3, 48, 35, 180);
-createPaws(3, 48, 96, 48, 30, 90);
-createPaws(96, 48, 96, 73, 35, 180);
-createPaws(96, 73, 3, 73, 30, 270);
-createPaws(3, 73, 3, 91, 20, 180);
+createPaws(3, 19, 3, 46, 35, 180);
+createPaws(3, 46, 96, 46, 30, 90);
+createPaws(96, 46, 96, 68, 30, 180);
+createPaws(96, 68, 3, 68, 30, 270);
+createPaws(3, 68, 3, 91, 24, 180);
 
 const paws = document.querySelectorAll('.paw');
 
